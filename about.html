@@ -8,6 +8,12 @@
 >
   <head>
     <meta charset="UTF-8" />
+    <script>
+      // Apply saved theme before first paint to prevent a dark-mode flash on navigation
+      if (localStorage.getItem("dark") === "true") {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
     <link rel="icon" type="image/svg+xml" href="images/initials_icon.svg" />
     <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700,800" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Nunito:300,400,600,700,800" rel="stylesheet">
